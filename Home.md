@@ -1,5 +1,5 @@
 **Process**:
-1.In ageing testing room of factory, moreover 100 phones are kept for ageing test after running this automated application.
+1. In ageing testing room of factory, moreover 100 phones are kept for ageing test after running this automated application.
 2.Check system settings write permission is allowed or not.
 3.With write allowance, automatically phone’s brightness is turned to 100% (255) and Wi-Fi, GPS, Bluetooth, flash light are 
   turned on using handler sequence.
